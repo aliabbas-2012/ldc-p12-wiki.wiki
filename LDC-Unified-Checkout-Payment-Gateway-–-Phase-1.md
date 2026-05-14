@@ -1,5 +1,3 @@
-# LDC Unified Checkout Payment Gateway – Phase 1
-
 We removed the Secure Acceptance (SA) fields and keys from the old payment methods and added a new Unified Checkout payment method in the admin panel.
 
 ---
