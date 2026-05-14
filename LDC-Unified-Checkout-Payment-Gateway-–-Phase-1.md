@@ -6,13 +6,13 @@ We removed the Secure Acceptance (SA) fields and keys from the old payment metho
 
 Added a new payment method:
 
-- `Spree::Gateway::LdcCyberSourceUc`
+- `Spree::Gateway::LdcCyberSourceUc` with display Front End
 
 <img width="1033" height="170" alt="Screenshot from 2026-05-14 17-52-33" src="https://github.com/user-attachments/assets/bb720298-5f92-4d2c-98bf-a6fcabcb330f" />
 
 ---
 
-## 2. Removed Secure Acceptance Integration from `Spree::Gateway::LdcCyberSourceSec` and keep only P12 integration
+## 2. Removed Secure Acceptance Integration from `Spree::Gateway::LdcCyberSourceSec` and keep only P12 integration and update the display to Back End
 
 ### Before Update
 
@@ -20,7 +20,7 @@ Added a new payment method:
 
 ### After Update
 
-<img width="1031" height="407" alt="Screenshot from 2026-05-14 18-03-51" src="https://github.com/user-attachments/assets/99143766-4c4a-4762-a7b6-bfa074b7e6f4" />
+<img width="1073" height="535" alt="Screenshot from 2026-05-14 18-40-37" src="https://github.com/user-attachments/assets/f511f4ac-f588-4524-94f7-af4773be13c4" />
 
 ---
 
