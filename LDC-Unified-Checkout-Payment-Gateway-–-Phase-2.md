@@ -20,3 +20,7 @@ We implemented the new Unified Checkout form and removed the old payment form.
 
 <img width="589" height="628" alt="Screenshot from 2026-05-26 23-07-47" src="https://github.com/user-attachments/assets/438499cf-75c3-458b-aa4c-aca198b0d618" />
 
+## 5. Unified checkout add an additional billing details section. We will handle this in the next phase. 
+<img width="533" height="590" alt="Screenshot from 2026-05-27 00-00-08" src="https://github.com/user-attachments/assets/0d785be4-99bc-44b7-8b70-73d43b13fe84" />
+ 
+
