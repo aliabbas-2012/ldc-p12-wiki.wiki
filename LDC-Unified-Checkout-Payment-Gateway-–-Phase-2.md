@@ -1,5 +1,4 @@
-We configured new unified checkout authorization and instead of redirect to another payment a sidebar payment form will open on same page
-
+We implemented the new Unified Checkout form and removed the old payment form.
 ---
 
 ## 1. Update New method `Spree::Gateway::LdcCyberSourceUc` to active and add unified keys from cybersource in respective input fields
@@ -21,18 +20,3 @@ We configured new unified checkout authorization and instead of redirect to anot
 
 <img width="589" height="628" alt="Screenshot from 2026-05-26 23-07-47" src="https://github.com/user-attachments/assets/438499cf-75c3-458b-aa4c-aca198b0d618" />
 
-## 5. After adding details we submit form and we will redirect to confirm order page when authorization successful
-
-<img width="1209" height="624" alt="Screenshot from 2026-05-26 23-08-34" src="https://github.com/user-attachments/assets/e93053fd-6432-4ee3-b1e2-a6c62d5e1ddd" />
-
-## 6. After confirming order we redirect to order confirmation page
-
-<img width="1209" height="624" alt="Screenshot from 2026-05-26 23-08-43" src="https://github.com/user-attachments/assets/fd447dc9-a652-4a87-ac82-f9ddfc60d018" />
-
-Now Order is created successfully after authorization
-
-<img width="1241" height="556" alt="Screenshot from 2026-05-26 23-13-47" src="https://github.com/user-attachments/assets/af955a24-59cc-4135-a4ad-0727608dd6a6" />
-
-Transaction created on cybersource test account
-
-<img width="1241" height="556" alt="Screenshot from 2026-05-26 23-16-03" src="https://github.com/user-attachments/assets/2d7a59ae-178c-4dda-a0db-b0e2fedac6c0" />
